@@ -2,16 +2,16 @@
 
 Диаграмма компонентов:
 
-Клиент --> API Gateway
-Telegram Bot --> API Gateway
-Admin UI --> API Gateway
-API Gateway --> Recommendation Service
-Recommendation Service --> H2 Database
-Recommendation Service --> PostgreSQL
-Recommendation Service --> Caffeine Cache
-Recommendation Service --> RuleEngine
-RuleEngine --> Static Rules
-RuleEngine --> Dynamic Rules
+Клиент-->API Gateway
+Telegram Bot-->API Gateway
+Admin UI-->API Gateway
+API Gateway-->Recommendation Service
+Recommendation Service-->H2 Database
+Recommendation Service-->PostgreSQL
+Recommendation Service-->Caffeine Cache
+Recommendation Service-->RuleEngine
+RuleEngine-->Static Rules
+RuleEngine-->Dynamic Rules
 
 Скриншот: 
 
