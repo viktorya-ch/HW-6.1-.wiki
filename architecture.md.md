@@ -1,23 +1,28 @@
 **Архитектура**
-Диаграмма компонентов 
-```mermaid
-componentDiagram
-component "Telegram Bot" as bot
-component "REST API" as api
-component "Recommendation Service" as service
-component "Rule Management Service" as rule_service
-component "User Repository" as user_repo
-component "Dynamic Rule Repository" as dyn_repo
-component "H2 Database" as h2
-component "PostgreSQL" as pg
-component "Caching Layer" as cache
 
-bot-->api:HTTP
-api-->service
-service-->user_repo
-service-->dyn_repo
-user_repo-->h2
-dyn_repo-->pg
-service-->cache
-cache-->h2
+Диаграмма компонентов:
+
+Клиент --> API Gateway
+Telegram Bot --> API Gateway
+Admin UI --> API Gateway
+API Gateway --> Recommendation Service
+Recommendation Service --> H2 Database
+Recommendation Service --> PostgreSQL
+Recommendation Service --> Caffeine Cache
+Recommendation Service --> RuleEngine
+RuleEngine --> Static Rules
+RuleEngine --> Dynamic Rules
+
+Скриншот: 
+
+https://viewer.diagrams.net/?tags=%7B%7D&lightbox=1&highlight=0000ff&edit=https%3A%2F%2Fapp.diagrams.net%2F%23G1ETDz8LI_0UJ2J3VHnm3az07I4r2jqUIo%23%257B%2522pageId%2522%253A%2522PIcdryNWZcKc-I05kO_n%2522%257D&layers=1&nav=1&dark=auto#G1ETDz8LI_0UJ2J3VHnm3az07I4r2jqUIo
+
+
+***
+
+
+
+
+
+
 
