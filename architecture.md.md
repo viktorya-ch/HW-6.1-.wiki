@@ -29,7 +29,7 @@ https://viewer.diagrams.net/?tags=%7B%7D&lightbox=1&highlight=0000ff&edit=https%
 
 
 ***
-
+Диаграмма деятельности
 
 
 
