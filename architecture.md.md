@@ -46,7 +46,7 @@ RuleEngine-->Dynamic Rules
 
 Скриншот:
 
-https://viewer.diagrams.net/?tags=%7B%7D&lightbox=1&highlight=0000ff&edit=_blank&layers=1&nav=1&dark=auto#G1zPY6TG_C3tzEQHriUp8GqPswdEobUlGp
+![screenshot1](https://github.com/viktorya-ch/HW-6.1-/blob/master/%D0%A1%D0%BD%D0%B8%D0%BC%D0%BE%D0%BA%20%D1%8D%D0%BA%D1%80%D0%B0%D0%BD%D0%B0_23-8-2025_17402_viewer.diagrams.net.jpeg)
 
 
 ***
@@ -74,9 +74,7 @@ D1-->D3[Анализ популярности продукта]
 
 
 
-Скриншот:
-
-https://viewer.diagrams.net/?tags=%7B%7D&lightbox=1&highlight=0000ff&edit=_blank&layers=1&nav=1&dark=auto#G1ztg3HYsPsc_6JXn1oHFQRIYNYDfw8ahi
+![screenshot2](https://github.com/viktorya-ch/HW-6.1-/blob/master/%D0%A1%D0%BD%D0%B8%D0%BC%D0%BE%D0%BA%20%D1%8D%D0%BA%D1%80%D0%B0%D0%BD%D0%B0_23-8-2025_174021_viewer.diagrams.net.jpeg)
 
 ***
 
