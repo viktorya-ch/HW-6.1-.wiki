@@ -21,11 +21,9 @@ Recommendation Service-->RuleEngine
 RuleEngine-->Static Rules
 
 RuleEngine-->Dynamic Rules
+ 
 
-
-Скриншот: 
-
-https://viewer.diagrams.net/?tags=%7B%7D&lightbox=1&highlight=0000ff&edit=https%3A%2F%2Fapp.diagrams.net%2F%23G1ETDz8LI_0UJ2J3VHnm3az07I4r2jqUIo%23%257B%2522pageId%2522%253A%2522PIcdryNWZcKc-I05kO_n%2522%257D&layers=1&nav=1&dark=auto#G1ETDz8LI_0UJ2J3VHnm3az07I4r2jqUIo
+![Скриншот](https://github.com//viktorya-ch/HW-6.1-/blob/master/Снимок%20экрана_23-8-2025_173933_viewer.diagrams.net.jpeg)
 
 
 ***
