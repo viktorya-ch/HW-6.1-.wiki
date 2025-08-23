@@ -23,7 +23,7 @@ RuleEngine-->Static Rules
 RuleEngine-->Dynamic Rules
  
 
-![Скриншот](https://github.com//viktorya-ch/HW-6.1-/blob/master/Снимок%20экрана_23-8-2025_173933_viewer.diagrams.net.jpeg)
+![screenshot](https://github.com//viktorya-ch/HW-6.1-/blob/master/Снимок%20экрана_23-8-2025_173933_viewer.diagrams.net.jpeg)
 
 
 ***
